@@ -1,0 +1,1 @@
+Super Progressive Web Apps is a WordPress Plugin that helps to convert your website into a Progressive Web App in just 2 minutes.
