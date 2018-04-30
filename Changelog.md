@@ -2,20 +2,20 @@
 
 #### 1.6
 Date: 23.April.2018
-New Feature: WordPress Multisite Network Compatibility. One of the most requested features for SuperPWA is now here! Thanks @juslintek for doing a major share of the heavy lifting.
-New Feature: Added description to the manifest. You can now include a brief description of what your app is about.
-Enhancement: Moved manifest to the very top of wp_head for better compatibility with some browsers.
-Enhancement: Improved the file and folder naming, organization, and inline documentation for better readability.
-Enhancement: Force https:// on all assets and dependencies solving the problem of http:// URLs in manifest and service worker once and for all.
-Enhancement: Relative URL for manifest for out of the box compatibility with CDN’s.
-Enhancement: Removed forcing of trailing slash on manifest and service worker URLs for better compatibility.
+* New Feature: WordPress Multisite Network Compatibility. One of the most requested features for SuperPWA is now here! Thanks @juslintek for doing a major share of the heavy lifting.
+* New Feature: Added description to the manifest. You can now include a brief description of what your app is about.
+* Enhancement: Moved manifest to the very top of wp_head for better compatibility with some browsers.
+* Enhancement: Improved the file and folder naming, organization, and inline documentation for better readability.
+* Enhancement: Force https:// on all assets and dependencies solving the problem of http:// URLs in manifest and service worker once and for all.
+* Enhancement: Relative URL for manifest for out of the box compatibility with CDN’s.
+* Enhancement: Removed forcing of trailing slash on manifest and service worker URLs for better compatibility.
 
 #### 1.5
-Date: 18.March.2018
-New Feature: OneSignal integration for Push notifications.
-Enhancement: Moved manifest to the top of wp_head for easier detection by browsers.
-Enhancement: Added support for custom AMP endpoints for AMP for WordPress and AMP for WP.
-Enhancement: Added UI notice when using AMP for WordPress to warn user not to use the AMP version of start page if the start page is the homepage, the blog index, or the archives page.
+* Date: 18.March.2018
+* New Feature: OneSignal integration for Push notifications.
+* Enhancement: Moved manifest to the top of wp_head for easier detection by browsers.
+* Enhancement: Added support for custom AMP endpoints for AMP for WordPress and AMP for WP.
+* Enhancement: Added UI notice when using AMP for WordPress to warn user not to use the AMP version of start page if the start page is the homepage, the blog index, or the archives page.
 
 #### 1.4
 * Date: 21.February.2018
