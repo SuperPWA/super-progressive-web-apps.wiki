@@ -1,5 +1,30 @@
 ### Changelog
 
+#### 1.8
+* Date: [31.May.2018](https://superpwa.com/push-notifications-are-here-again/?utm_source=wordpress.org&utm_medium=changelog)
+* Tested with WordPress 4.9.6. 
+* New Add-On: Apple Touch Icons. Set the Application Icon and Splash Screen Icon as Apple Touch Icons for compatibility with iOS devices. 
+* Enhancement: Added support for Add to Home Screen prompt for Chrome 68 and beyond. 
+* Enhancement: Better add-on activation and deactivation by hooking onto admin_post action. 
+* Enhancement: Attempt to generate manifest and service worker automatically on visiting the SuperPWA settings page after adjusting root folder permissions. 
+* Enhancement: Generated a .pot file with all strings for translation. You can also translate SuperPWA to your language by visiting [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/super-progressive-web-apps) 
+* Bug Fix: Compatibility issues with OneSignal are resolved for single installs. 
+* Bug Fix: Updated plugin action links and admin notices with the correct admin menu link. 
+
+#### 1.7.1
+* Date: 05.May.2018
+* Bug Fix: Fix fatal error in PHP versions prior to PHP 5.5. "Cant use function return value in write context".
+
+#### 1.7
+* Date: [03.May.2018](https://superpwa.com/introducing-add-ons-for-superpwa/?utm_source=wordpress.org&utm_medium=changelog)
+* Minimum required WordPress version is now 3.6.0 (previously 3.5.0).
+* New Feature: Add-Ons for SuperPWA is here!
+* New Feature: SuperPWA is now a top-level menu to accommodate for the Add-Ons sub-menu page.
+* New Feature: Add UTM Tracking parameters to the Start URL with the [UTM Tracking Add-On](https://superpwa.com/addons/utm-tracking/?utm_source=wordpress.org&utm_medium=changelog).
+* Enhancement: Service worker URLs are now relative to accommodate for domain mapped Multisites.
+* Bug Fix: Incorrect start_url when WordPress is installed in a folder, or when inner pages are used as start_url.
+* Bug Fix: Incorrect manifest and service worker URLs when WordPress is installed in a folder.
+
 #### 1.6
 Date: 23.April.2018
 * New Feature: WordPress Multisite Network Compatibility. One of the most requested features for SuperPWA is now here! Thanks @juslintek for doing a major share of the heavy lifting.
